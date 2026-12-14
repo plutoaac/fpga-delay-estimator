@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 394" width="1160" height="394" role="img" aria-labelledby="title desc">
+<title id="title">同一个目标格，两个不同的落点</title>
+<desc id="desc">从 A_BQ1 到 A_A3 的自由空间核示例。先北后东用时 127 加 71 等于 198 皮秒。先东后北用时 129 加 68 等于 197 皮秒。</desc>
+<defs>
+  <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.12" fill="#344b68"/></pattern>
+  <linearGradient id="bg" x2="1" y2=".65"><stop stop-color="#101e33"/><stop offset="1" stop-color="#0b1424"/></linearGradient>
+  <marker id="mint" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#57edc4"/></marker>
+  <marker id="blue" markerWidth="6" markerHeight="6" refX="4" refY="3" orient="auto"><path d="M0 0L5 3L0 6Z" fill="#93bafe"/></marker>
+  <g id="srbc"><rect x="-35" y="-35" width="70" height="70" rx="9" fill="#172d48" stroke="#47617f" stroke-width="1.5"/><path fill="none" stroke="#405a77" stroke-width="2" d="M-35 -18H-17V-35M35 -18H17V-35M-35 18H-17V35M35 18H17V35"/><rect x="-24" y="-24" width="48" height="48" rx="5" fill="#0e1b30" stroke="#314966"/></g>
+  <style>
+    text{font-family:'Segoe UI','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif;fill:#eef6ff}
+    .mono{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+    .minor{font-size:17px;fill:#a6b8d1}
+    .cost{font-size:21px;font-weight:600}
+    .a{fill:#9fc3ff}.b{fill:#61f0c8}
+    .over{font-weight:600;font-size:15px;letter-spacing:2.1px;fill:#a8bdd9}
+  </style>
+</defs>
+<rect width="1160" height="394" rx="18" fill="url(#bg)"/>
+<rect x="1" y="1" width="546" height="392" rx="18" fill="url(#grid)" opacity=".65"/>
+<path stroke="#30445f" d="M548 32V362"/>
+<text x="35" y="39" class="mono over">01  /  SRB GRID</text>
+<text x="506" y="39" text-anchor="end" class="mono minor">Δ = (+1, +1)</text>
+<g stroke="#2e4968" fill="none" stroke-width="2">
+  <path d="M35 113H508M35 306H508M111 66V358M428 66V358"/>
+  <path d="M35 127H508M35 292H508M125 66V358M414 66V358"/>
+</g>
+<use href="#srbc" x="111" y="113"/><use href="#srbc" x="428" y="306"/>
+<rect x="62" y="257" width="98" height="84" rx="10" fill="#172d48" stroke="#5b789c" stroke-width="1.5"/>
+<rect x="348" y="74" width="163" height="104" rx="12" fill="#142944" stroke="#6081a6" stroke-width="1.5"/>
+<g stroke="#93bafe" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M111 293V140" marker-end="url(#blue)"/><path d="M111 125V113H348" marker-end="url(#blue)"/>
+</g>
+<g stroke="#57edc4" stroke-width="5" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M127 306H402" marker-end="url(#mint)"/><path d="M416 306H428V179" marker-end="url(#mint)"/>
+</g>
+<g fill="#0d182c" stroke-width="4"><circle cx="111" cy="113" r="10" stroke="#93bafe"/><circle cx="428" cy="306" r="10" stroke="#57edc4"/><circle cx="111" cy="306" r="12" stroke="#eef6ff"/></g>
+<path d="M357 113H448" stroke="#93bafe" stroke-width="3" stroke-dasharray="5 5"/>
+<path d="M428 169V147L459 117" stroke="#57edc4" fill="none" stroke-width="3" stroke-dasharray="5 5"/>
+<circle cx="358" cy="113" r="6" fill="#93bafe"/><circle cx="428" cy="169" r="6" fill="#57edc4"/><circle cx="462" cy="113" r="10" fill="#eef6ff"/>
+<g class="cost"><text x="67" y="213" text-anchor="middle" class="mono a">74</text><text x="240" y="94" text-anchor="middle" class="mono a">53</text><text x="267" y="287" text-anchor="middle" class="mono b">72</text><text x="455" y="235" class="mono b">57</text></g>
+<text x="167" y="332" class="mono" font-size="18">A_BQ1</text>
+<text x="462" y="99" text-anchor="middle" class="mono" font-size="17">A_A3</text>
+<text x="376" y="144" class="mono a" font-size="17">+71</text><text x="450" y="157" class="mono b" font-size="17">+68</text>
+<text x="111" y="369" text-anchor="middle" class="mono minor">(0, 0)</text><text x="431" y="369" text-anchor="middle" class="mono minor">delay / ps</text>
+<text x="591" y="46" class="mono over">02  /  MIN-PLUS</text>
+<text x="590" y="93" font-size="31" font-weight="650">早到 2 ps，为什么反而慢了？</text>
+<g fill="none" stroke="#2b405b"><path d="M590 122H1116M590 219H1116M590 317H1116"/></g>
+<g font-size="19">
+  <text x="591" y="155" class="a">先北后东</text><text x="591" y="193" class="mono a" font-size="22">ISEB[1]</text>
+  <text x="591" y="252" class="b">先东后北</text><text x="591" y="290" class="mono b" font-size="22">ISNA[1]</text>
+</g>
+<g font-size="27">
+  <text x="766" y="185" class="mono">127 + 71</text><text x="931" y="185" class="mono minor">=</text>
+  <text x="766" y="282" class="mono">129 + 68</text><text x="931" y="282" class="mono minor">=</text>
+  <text x="1112" y="185" text-anchor="end" class="mono a" font-weight="600">198 ps</text>
+  <text x="1112" y="282" text-anchor="end" class="mono b" font-weight="700">197 ps</text>
+</g>
+<text x="590" y="359" font-size="21">保留到达端口，接上末段 Arc 后再取最小值。</text>
+</svg>
